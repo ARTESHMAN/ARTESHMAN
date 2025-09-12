@@ -44,7 +44,7 @@
 <p>
   Here are some of the projects I'm working on:
   <ul>
-    <li><b><a href="https://github.com/ARTESHMAN/ByteFood-Backend">ByteFood-Backend</a>:</b> The backend for an online food ordering platform (Java, Spring).</li>
+    <li><b><a href="https://github.com/ARTESHMAN/ByteFood-Backend">ByteFood-Backend</a>:</b> The backend for an online food ordering platform (Java).</li>
     <li><b><a href="https://github.com/ARTESHMAN/ByteFood-Front-End">ByteFood-Front-End</a>:</b> Desktop client for ByteFood (JavaFX).</li>
     <li><b><a href="https://github.com/ARTESHMAN/FPGA-Fitness-Scheduler">FPGA-Fitness-Scheduler</a>:</b> A fitness training scheduler implemented on FPGA.</li>
     <li><b><a href="https://github.com/ARTESHMAN/PACMAN">PACMAN</a>:</b> A PAC-MAN game implementation.</li>
