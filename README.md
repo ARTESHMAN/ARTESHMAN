@@ -6,7 +6,7 @@
 <p align="center">
   <br/>
   <br/>
-  I'm passionate about computer networks, network security, and IT systems administration.  
+  I'm passionate about computer networks and IT systems administration.  
   <br/>
   I'm always learning and working on hands-on projects to strengthen my skills in networking and infrastructure.
 </p>
@@ -18,7 +18,6 @@
 #### Networking & IT Infrastructure
 <p align="left">
   <img src="https://img.shields.io/badge/Networking-00599C?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking"/>
-  <img src="https://img.shields.io/badge/Network%20Security-CC0000?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Network Security"/>
   <img src="https://img.shields.io/badge/CompTIA%20Network+-0078D4?style=for-the-badge&logo=comptia&logoColor=white" alt="Network+"/>
   <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windowsserver&logoColor=white" alt="Windows Server"/>
 </p>
@@ -47,6 +46,8 @@
   <ul>
     <li><b><a href="https://github.com/ARTESHMAN/ByteFood-Backend">ByteFood-Backend</a>:</b> The backend for an online food ordering platform (Java, Spring).</li>
     <li><b><a href="https://github.com/ARTESHMAN/ByteFood-Front-End">ByteFood-Front-End</a>:</b> Desktop client for ByteFood (JavaFX).</li>
+    <li><b><a href="https://github.com/ARTESHMAN/FPGA-Fitness-Scheduler">FPGA-Fitness-Scheduler</a>:</b> A fitness training scheduler implemented on FPGA.</li>
+    <li><b><a href="https://github.com/ARTESHMAN/PACMAN">PACMAN</a>:</b> A PAC-MAN game implementation.</li>
   </ul>
 </p>
 
