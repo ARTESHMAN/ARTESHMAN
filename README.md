@@ -46,13 +46,13 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ARTESHMAN/Byte-Food-Backend">Byte Food</a></h3>
+      <h3><a href="https://github.com/ARTESHMAN/ByteFood-Backend">ByteFood</a></h3>
       <p>Full-stack food delivery platform inspired by Snappfood with 4 user roles (Buyer, Seller, Courier, Admin). Built with a <b>Core Java</b> HTTP server, <b>Hibernate ORM</b>, <b>MySQL</b>, JWT REST API, and a <b>JavaFX</b> desktop client.</p>
       <p><code>Java</code> <code>Hibernate</code> <code>MySQL</code> <code>JWT</code> <code>REST API</code> <code>JavaFX</code></p>
       <p>
-        <a href="https://github.com/ARTESHMAN/Byte-Food-Backend"><img src="https://img.shields.io/badge/Repo-Backend-2f81f7?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Backend Repo" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/ByteFood-Front-End"><img src="https://img.shields.io/badge/Repo-Frontend-8957e5?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Frontend Repo" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/Byte-Food-Backend/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/Byte-Food-Backend?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
+        <a href="https://github.com/ARTESHMAN/ByteFood-Backend"><img src="https://img.shields.io/badge/Repo-Backend-2f81f7?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Backend Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/ByteFood-Frontend"><img src="https://img.shields.io/badge/Repo-Frontend-8957e5?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Frontend Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/ByteFood-Backend/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/ByteFood-Backend?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
   </tr>
