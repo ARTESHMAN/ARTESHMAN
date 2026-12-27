@@ -41,7 +41,8 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p><code>Python</code> <code>FastAPI</code> <code>OR-Tools</code> <code>React</code> <code>TypeScript</code> <code>Capacitor</code></p>
       <p>
         <a href="https://github.com/ARTESHMAN/meridian-academic-os/releases/tag/v2.2.0"><img src="https://img.shields.io/badge/Release-v2.2.0-2f81f7?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Meridian v2.2.0" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/meridian-academic-os"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Meridian Repo" /></a>
+        <a href="https://github.com/ARTESHMAN/meridian-academic-os"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Meridian Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/meridian-academic-os/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/meridian-academic-os?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -51,7 +52,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>
         <a href="https://github.com/ARTESHMAN/Byte-Food-Backend"><img src="https://img.shields.io/badge/Repo-Backend-2f81f7?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Backend Repo" /></a>&nbsp;
         <a href="https://github.com/ARTESHMAN/ByteFood-Front-End"><img src="https://img.shields.io/badge/Repo-Frontend-8957e5?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Frontend Repo" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/Byte-Food-Backend/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/Byte-Food-Backend?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
+        <a href="https://github.com/ARTESHMAN/Byte-Food-Backend/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/Byte-Food-Backend?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
   </tr>
@@ -63,7 +64,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>
         <a href="https://arteshman.github.io/habit-tracker/"><img src="https://img.shields.io/badge/Live-Demo-1f883d?style=flat&logo=googlechrome&logoColor=white&labelColor=21262d" alt="Live Demo" /></a>&nbsp;
         <a href="https://github.com/ARTESHMAN/habit-tracker/releases/download/android-latest/Momentum.apk"><img src="https://img.shields.io/badge/Download-APK-238636?style=flat&logo=android&logoColor=white&labelColor=21262d" alt="Android APK" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/habit-tracker/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/habit-tracker?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
+        <a href="https://github.com/ARTESHMAN/habit-tracker/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/habit-tracker?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -72,7 +73,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p><code>Python</code> <code>PySide6</code> <code>OpenCV</code> <code>ByteTrack</code> <code>CSRT</code></p>
       <p>
         <a href="https://github.com/ARTESHMAN/FrameTag-Suite"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="FrameTag-Suite Repo" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/FrameTag-Suite/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/FrameTag-Suite?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
+        <a href="https://github.com/ARTESHMAN/FrameTag-Suite/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/FrameTag-Suite?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
   </tr>
@@ -83,7 +84,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p><code>Verilog</code> <code>FPGA</code> <code>FSM</code> <code>Digital Logic</code></p>
       <p>
         <a href="https://github.com/ARTESHMAN/FPGA-Fitness-Scheduler"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="FPGA Repo" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/FPGA-Fitness-Scheduler/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/FPGA-Fitness-Scheduler?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
+        <a href="https://github.com/ARTESHMAN/FPGA-Fitness-Scheduler/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/FPGA-Fitness-Scheduler?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -92,7 +93,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p><code>C99</code> <code>Raylib</code> <code>Game Dev</code></p>
       <p>
         <a href="https://github.com/ARTESHMAN/PACMAN"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Pac-Man Repo" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/PACMAN/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/PACMAN?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
+        <a href="https://github.com/ARTESHMAN/PACMAN/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/PACMAN?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
   </tr>
@@ -166,7 +167,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
 </div>
 <br/>
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ARTESHMAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="ARTESHMAN GitHub Stats" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api?username=ARTESHMAN&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&cache_seconds=1800&v=2" alt="ARTESHMAN GitHub Stats" height="175" />
   &nbsp;
   <img src="https://streak-stats.demolab.com/?user=ARTESHMAN&theme=tokyonight&hide_border=true&background=1a1b26" alt="ARTESHMAN Contribution Streak" height="175" />
 </div>
