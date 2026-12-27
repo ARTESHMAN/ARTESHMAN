@@ -70,7 +70,7 @@
     <rect x="360" y="176" width="280" height="1.5" rx="1" fill="url(#accent)" opacity="0.6"/>
 
     <!-- Tagline -->
-    <text x="500" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#9aa5ce" letter-spacing="0.6">Backend &amp; Full-Stack Systems  •  AI &amp; Automation  •  IT Infrastructure</text>
+    <text x="500" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#9aa5ce" letter-spacing="0.6">Backend &amp; Software Engineering  •  Systems &amp; Hardware  •  IT Infrastructure</text>
 
     <!-- Outer Border -->
     <rect x="0.75" y="0.75" width="998.5" height="238.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
