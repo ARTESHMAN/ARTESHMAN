@@ -3,19 +3,11 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alimoghaddam014">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://t.me/arteshman">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="mailto:alimoghaddam5966@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://instagram.com/ali_moghaddam014">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <img src="https://img.shields.io/github/followers/ARTESHMAN?label=Followers&style=for-the-badge&color=7aa2f7&labelColor=1a1b26" alt="GitHub Followers" />
+  <a href="https://www.linkedin.com/in/alimoghaddam014"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://t.me/arteshman"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>&nbsp;
+  <a href="mailto:alimoghaddam5966@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://instagram.com/ali_moghaddam014"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;
+  <a href="https://github.com/ARTESHMAN?tab=followers"><img src="https://img.shields.io/github/followers/ARTESHMAN?label=Followers&style=for-the-badge&color=2f81f7&labelColor=21262d" alt="GitHub Followers" /></a>
 </p>
 
 <br/>
@@ -39,10 +31,8 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>AI-powered academic assignment &amp; scheduling platform built for AUT students (<code>courses.aut.ac.ir</code>). Combines read-only Moodle LMS sync, a <b>Google OR-Tools CP-SAT</b> optimizer, interactive calendar, and Android APK CI/CD.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>OR-Tools</code> <code>React</code> <code>TypeScript</code> <code>Capacitor</code></p>
       <p>
-        <a href="https://github.com/ARTESHMAN/meridian-academic-os/releases/tag/v2.2.0">
-          <img src="https://img.shields.io/badge/Release-v2.2.0-7aa2f7?style=flat-square&labelColor=1a1b26" alt="Meridian v2.2.0" />
-        </a>
-        <img src="https://img.shields.io/github/stars/ARTESHMAN/meridian-academic-os?style=flat-square&color=e0af68&labelColor=1a1b26" alt="Stars" />
+        <a href="https://github.com/ARTESHMAN/meridian-academic-os/releases/tag/v2.2.0"><img src="https://img.shields.io/badge/Release-v2.2.0-2f81f7?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Meridian v2.2.0" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/meridian-academic-os"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Meridian Repo" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -50,13 +40,9 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>Full-stack food delivery platform inspired by Snappfood with 4 user roles (Buyer, Seller, Courier, Admin). Built with a <b>Core Java</b> HTTP server, <b>Hibernate ORM</b>, <b>MySQL</b>, JWT REST API, and a <b>JavaFX</b> desktop client.</p>
       <p><code>Java</code> <code>Hibernate</code> <code>MySQL</code> <code>JWT</code> <code>REST API</code> <code>JavaFX</code></p>
       <p>
-        <a href="https://github.com/ARTESHMAN/Byte-Food-Backend">
-          <img src="https://img.shields.io/badge/Backend-7aa2f7?style=flat-square&labelColor=1a1b26&logo=github" alt="Backend Repo" />
-        </a>
-        <a href="https://github.com/ARTESHMAN/ByteFood-Front-End">
-          <img src="https://img.shields.io/badge/Frontend-bb9af7?style=flat-square&labelColor=1a1b26&logo=github" alt="Frontend Repo" />
-        </a>
-        <img src="https://img.shields.io/github/stars/ARTESHMAN/Byte-Food-Backend?style=flat-square&color=e0af68&labelColor=1a1b26" alt="Stars" />
+        <a href="https://github.com/ARTESHMAN/Byte-Food-Backend"><img src="https://img.shields.io/badge/Repo-Backend-2f81f7?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Backend Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/ByteFood-Front-End"><img src="https://img.shields.io/badge/Repo-Frontend-8957e5?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Frontend Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/Byte-Food-Backend/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/Byte-Food-Backend?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
       </p>
     </td>
   </tr>
@@ -66,13 +52,9 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>Offline-first Personal Operating System &amp; RPG habit progression engine with analytics, quests, an optional FastAPI AI backend, live GitHub Pages deployment, and an Android APK.</p>
       <p><code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind v4</code> <code>Zustand</code> <code>FastAPI</code></p>
       <p>
-        <a href="https://arteshman.github.io/habit-tracker/">
-          <img src="https://img.shields.io/badge/Live_Demo-73daca?style=flat-square&labelColor=1a1b26" alt="Live Demo" />
-        </a>
-        <a href="https://github.com/ARTESHMAN/habit-tracker/releases/download/android-latest/Momentum.apk">
-          <img src="https://img.shields.io/badge/Android_APK-9ece6a?style=flat-square&labelColor=1a1b26&logo=android&logoColor=white" alt="Android APK" />
-        </a>
-        <img src="https://img.shields.io/github/stars/ARTESHMAN/habit-tracker?style=flat-square&color=e0af68&labelColor=1a1b26" alt="Stars" />
+        <a href="https://arteshman.github.io/habit-tracker/"><img src="https://img.shields.io/badge/Live-Demo-1f883d?style=flat&logo=googlechrome&logoColor=white&labelColor=21262d" alt="Live Demo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/habit-tracker/releases/download/android-latest/Momentum.apk"><img src="https://img.shields.io/badge/Download-APK-238636?style=flat&logo=android&logoColor=white&labelColor=21262d" alt="Android APK" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/habit-tracker/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/habit-tracker?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -80,7 +62,8 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>High-throughput desktop workstation for video annotation, multi-object tracking (<b>ByteTrack / CSRT</b>), and automated computer vision dataset curation.</p>
       <p><code>Python</code> <code>PySide6</code> <code>OpenCV</code> <code>ByteTrack</code> <code>CSRT</code></p>
       <p>
-        <img src="https://img.shields.io/github/stars/ARTESHMAN/FrameTag-Suite?style=flat-square&color=e0af68&labelColor=1a1b26" alt="Stars" />
+        <a href="https://github.com/ARTESHMAN/FrameTag-Suite"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="FrameTag-Suite Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/FrameTag-Suite/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/FrameTag-Suite?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
       </p>
     </td>
   </tr>
@@ -90,7 +73,8 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>Digital workout &amp; rest interval scheduling system designed with a finite state machine (FSM) in <b>Verilog</b> and implemented on FPGA hardware with LCD, 7-segment, and buzzer outputs.</p>
       <p><code>Verilog</code> <code>FPGA</code> <code>FSM</code> <code>Digital Logic</code></p>
       <p>
-        <img src="https://img.shields.io/github/stars/ARTESHMAN/FPGA-Fitness-Scheduler?style=flat-square&color=e0af68&labelColor=1a1b26" alt="Stars" />
+        <a href="https://github.com/ARTESHMAN/FPGA-Fitness-Scheduler"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="FPGA Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/FPGA-Fitness-Scheduler/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/FPGA-Fitness-Scheduler?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -98,7 +82,8 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
       <p>2D arcade recreation of classic Pac-Man built in <b>C99</b> with <b>Raylib 5.0</b>, featuring custom ghost AI, power-ups, multi-level campaign, audio, and a persistent leaderboard.</p>
       <p><code>C99</code> <code>Raylib</code> <code>Game Dev</code></p>
       <p>
-        <img src="https://img.shields.io/github/stars/ARTESHMAN/PACMAN?style=flat-square&color=e0af68&labelColor=1a1b26" alt="Stars" />
+        <a href="https://github.com/ARTESHMAN/PACMAN"><img src="https://img.shields.io/badge/Source-Code-383e47?style=flat&logo=github&logoColor=white&labelColor=21262d" alt="Pac-Man Repo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/PACMAN/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/PACMAN?style=flat&label=Stars&color=9e6a03&labelColor=21262d" alt="Stars" /></a>
       </p>
     </td>
   </tr>
