@@ -153,6 +153,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
 | Program / Certificate | Institution | Period |
 | :--- | :--- | :--- |
 | **B.Sc. in Computer Engineering** | Amirkabir University of Technology (AUT), Tehran | Oct 2024 – Present |
+| **LPIC-1** (Linux System Administration) | Tehran Institute of Technology | Jul 2026 |
 | **MCSA** (Windows Server &amp; Infrastructure) | Tehran Institute of Technology | Mar 2026 |
 | **English — Advance 3 (Fluent)** | Iran Language Institute | Jun 2022 |
 
