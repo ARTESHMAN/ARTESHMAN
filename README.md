@@ -16,9 +16,18 @@
 
 I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University of Technology (Tehran Polytechnic)** bridging **software engineering** and **IT infrastructure**.
 
-- **Software & Systems:** Building full-stack applications, Core Java/FastAPI backends, desktop tools, computer vision utilities, and low-level C & Verilog/FPGA projects.
+- **Software & Systems:** Building full-stack applications, Core Java/FastAPI backends, desktop tools, end-to-end computer vision pipelines, and low-level C & Verilog/FPGA projects.
 - **Networking & Infrastructure:** Certified in **MCSA** with hands-on knowledge of **Windows Server 2025**, **Linux (LPIC-1)**, **CompTIA Network+**, and **Windows 11 configuration**.
 - **Goal:** Continuously learning, shipping practical projects, and growing inside strong engineering teams.
+
+<br/>
+
+## Experience
+
+### Industrial Smoke &amp; Fire Detection — Computer Vision Project *(Team / Industry)*
+- Built an **end-to-end computer vision pipeline** to detect **smoke and fire** across industrial camera feeds.
+- Owned the full workflow from scratch: **custom dataset creation &amp; curation**, **data annotation/tagging**, **training and comparing multiple detection models**, and **deploying models for live inference**.
+- <code>Python</code> <code>Computer Vision</code> <code>Object Detection</code> <code>Dataset Curation</code>
 
 <br/>
 
@@ -118,6 +127,7 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
 #### Computer Vision, Optimization &amp; Embedded
 <p>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Object_Detection-4C35B5?style=for-the-badge&logoColor=white" alt="Object Detection" />
   <img src="https://img.shields.io/badge/PySide6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
   <img src="https://img.shields.io/badge/Google_OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google OR-Tools" />
   <img src="https://img.shields.io/badge/Raylib-000000?style=for-the-badge&logo=raylib&logoColor=white" alt="Raylib" />
