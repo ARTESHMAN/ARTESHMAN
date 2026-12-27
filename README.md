@@ -58,13 +58,13 @@ I'm **Ali Moghaddam**, a Computer Engineering student at **Amirkabir University 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ARTESHMAN/habit-tracker">Momentum 2.0</a></h3>
+      <h3><a href="https://github.com/ARTESHMAN/momentum-os">Momentum 2.0</a></h3>
       <p>Offline-first Personal Operating System &amp; RPG habit progression engine with analytics, quests, an optional FastAPI AI backend, live GitHub Pages deployment, and an Android APK.</p>
       <p><code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind v4</code> <code>Zustand</code> <code>FastAPI</code></p>
       <p>
-        <a href="https://arteshman.github.io/habit-tracker/"><img src="https://img.shields.io/badge/Live-Demo-1f883d?style=flat&logo=googlechrome&logoColor=white&labelColor=21262d" alt="Live Demo" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/habit-tracker/releases/download/android-latest/Momentum.apk"><img src="https://img.shields.io/badge/Download-APK-238636?style=flat&logo=android&logoColor=white&labelColor=21262d" alt="Android APK" /></a>&nbsp;
-        <a href="https://github.com/ARTESHMAN/habit-tracker/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/habit-tracker?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
+        <a href="https://arteshman.github.io/momentum-os/"><img src="https://img.shields.io/badge/Live-Demo-1f883d?style=flat&logo=googlechrome&logoColor=white&labelColor=21262d" alt="Live Demo" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/momentum-os/releases/download/android-latest/Momentum.apk"><img src="https://img.shields.io/badge/Download-APK-238636?style=flat&logo=android&logoColor=white&labelColor=21262d" alt="Android APK" /></a>&nbsp;
+        <a href="https://github.com/ARTESHMAN/momentum-os/stargazers"><img src="https://img.shields.io/github/stars/ARTESHMAN/momentum-os?style=flat&label=Stars&color=9e6a03&labelColor=21262d&v=2" alt="Stars" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
