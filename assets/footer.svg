@@ -1,0 +1,19 @@
+<svg width="1000" height="64" viewBox="0 0 1000 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1000" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#131b2e"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="75%" stop-color="#7dcfff"/>
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="64" rx="10" fill="url(#fbg)"/>
+  <rect x="0" y="0" width="1000" height="2" fill="url(#fline)"/>
+  <text x="500" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#9aa5ce" letter-spacing="0.8">Building reliable software &amp; resilient infrastructure  •  Tehran, Iran</text>
+</svg>
